@@ -1,0 +1,10 @@
+streamlit
+pypdf
+langchain-text-splitters
+sentence-transformers
+psycopg[binary]
+pgvector
+python-dotenv
+requests
+numpy
+bcrypt

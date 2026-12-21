@@ -1,0 +1,11 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.vscode/
+users.db
+*.dump
+data/documents/*
+!data/documents/.gitkeep
+data/quarantine/*
+!data/quarantine/.gitkeep
