@@ -1,11 +1,45 @@
-venv/
+# Environment variables
 .env
+.env.*
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# IDE settings
 .vscode/
-users.db
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite3
+
+# Generated files
+.DS_Store
+Thumbs.db
+
+# Sensitive documents
+quarantine/
+private_documents/
+employee_data/
+
+# Database backups
 *.dump
-data/documents/*
-!data/documents/.gitkeep
-data/quarantine/*
-!data/quarantine/.gitkeep
+*.backup
+*.sql
+
+# RAG uploaded documents
+data/documents/
+
+# Sensitive data
+data/private/
+data/confidential/
