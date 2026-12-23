@@ -8,4 +8,10 @@ python-dotenv
 requests
 numpy
 bcrypt
+streamlit
+psycopg2-binary
+python-dotenv
+langchain
+langchain-core
+langchain-ollama
 sarvamai
